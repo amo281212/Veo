@@ -859,7 +859,14 @@
       "Miércoles": [],
       "Jueves": [],
       "Viernes": [],
-      "Sábado": [],
+      "Sábado": [
+        {
+          "nombre": "La casa de muñecas de Gabby: La película",
+          "inicio": "12:48",
+          "fin": "14:22",
+          "descripcion": ""
+        }
+      ],
       "Domingo": []
     },
     "ENTComedy.cl": {
