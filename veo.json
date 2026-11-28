@@ -858,62 +858,7 @@
       "Martes": [],
       "Miércoles": [],
       "Jueves": [],
-      "Viernes": [
-        {
-          "nombre": "Tornados",
-          "inicio": "00:00",
-          "fin": "09:33",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Coco",
-          "inicio": "09:33",
-          "fin": "11:15",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Inferno",
-          "inicio": "11:15",
-          "fin": "13:17",
-          "descripcion": ""
-        },
-        {
-          "nombre": "El Legado Bourne",
-          "inicio": "13:17",
-          "fin": "15:29",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Diario de una pasión",
-          "inicio": "15:29",
-          "fin": "17:32",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Top Gun: Maverick",
-          "inicio": "17:32",
-          "fin": "19:39",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Kung Fu Panda 3",
-          "inicio": "19:39",
-          "fin": "21:08",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Hook: El regreso del Capitán Garfio",
-          "inicio": "21:08",
-          "fin": "23:30",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Los Simpson",
-          "inicio": "23:30",
-          "fin": "00:00",
-          "descripcion": ""
-        }
-      ],
+      "Viernes": [],
       "Sábado": [],
       "Domingo": []
     },
