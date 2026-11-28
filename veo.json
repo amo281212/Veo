@@ -1139,6 +1139,12 @@
           "inicio": "20:00",
           "fin": "22:13",
           "descripcion": ""
+        },
+        {
+          "nombre": "S.O.S. Vecinos al ataque",
+          "inicio": "22:13",
+          "fin": "00:00",
+          "descripcion": ""
         }
       ],
       "Domingo": []
