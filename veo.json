@@ -901,56 +901,7 @@
       "Martes": [],
       "Miércoles": [],
       "Jueves": [],
-      "Viernes": [
-        {
-          "nombre": "Maze Runner: La cura mortal",
-          "inicio": "01:00",
-          "fin": "10:46",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Iron Man",
-          "inicio": "10:46",
-          "fin": "12:49",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Tiburón",
-          "inicio": "12:49",
-          "fin": "14:57",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Horizonte Profundo",
-          "inicio": "14:57",
-          "fin": "16:40",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Ahora son 13",
-          "inicio": "16:40",
-          "fin": "18:43",
-          "descripcion": ""
-        },
-        {
-          "nombre": "La trampa",
-          "inicio": "18:43",
-          "fin": "20:25",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Black Widow",
-          "inicio": "20:25",
-          "fin": "22:35",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Batman Inicia",
-          "inicio": "22:35",
-          "fin": "00:00",
-          "descripcion": ""
-        }
-      ],
+      "Viernes": [],
       "Sábado": [],
       "Domingo": []
     }
