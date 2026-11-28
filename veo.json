@@ -966,7 +966,14 @@
       "Miércoles": [],
       "Jueves": [],
       "Viernes": [],
-      "Sábado": [],
+      "Sábado": [
+        {
+          "nombre": "Doc Hollywood",
+          "inicio": "12:58",
+          "fin": "14:43",
+          "descripcion": ""
+        }
+      ],
       "Domingo": []
     },
     "ENTMovies.cl": {
