@@ -1337,7 +1337,14 @@
           "descripcion": ""
         }
       ],
-      "Domingo": []
+      "Domingo": [
+        {
+          "nombre": "El señor de los anillos: Las dos torres",
+          "inicio": "01:00",
+          "fin": "10:51",
+          "descripcion": ""
+        }
+      ]
     }
   }
 }
