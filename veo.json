@@ -883,56 +883,7 @@
       "Martes": [],
       "Miércoles": [],
       "Jueves": [],
-      "Viernes": [
-        {
-          "nombre": "Eternals",
-          "inicio": "00:00",
-          "fin": "10:38",
-          "descripcion": ""
-        },
-        {
-          "nombre": "A él no le gustas tanto",
-          "inicio": "10:38",
-          "fin": "12:44",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Bourne: El Ultimátum",
-          "inicio": "12:44",
-          "fin": "14:35",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Wolverine: Inmortal",
-          "inicio": "14:35",
-          "fin": "16:50",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Las brujas",
-          "inicio": "16:50",
-          "fin": "18:25",
-          "descripcion": ""
-        },
-        {
-          "nombre": "La propuesta",
-          "inicio": "18:25",
-          "fin": "20:12",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Los Cazafantasmas",
-          "inicio": "20:12",
-          "fin": "21:56",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Ghostbusters: Apocalipsis Fantasma",
-          "inicio": "21:56",
-          "fin": "00:00",
-          "descripcion": ""
-        }
-      ],
+      "Viernes": [],
       "Sábado": [],
       "Domingo": []
     },
