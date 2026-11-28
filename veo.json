@@ -1147,7 +1147,14 @@
           "descripcion": ""
         }
       ],
-      "Domingo": []
+      "Domingo": [
+        {
+          "nombre": "Titanic",
+          "inicio": "00:00",
+          "fin": "09:12",
+          "descripcion": ""
+        }
+      ]
     },
     "ENTDrama.cl": {
       "Lunes": [],
