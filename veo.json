@@ -1248,7 +1248,14 @@
           "descripcion": ""
         }
       ],
-      "Domingo": []
+      "Domingo": [
+        {
+          "nombre": "Jack Reacher: Bajo la mira",
+          "inicio": "00:00",
+          "fin": "09:19",
+          "descripcion": ""
+        }
+      ]
     },
     "ENTExtreme.cl": {
       "Lunes": [],
