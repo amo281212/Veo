@@ -882,32 +882,7 @@
       "Lunes": [],
       "Martes": [],
       "Miércoles": [],
-      "Jueves": [
-        {
-          "nombre": "Volver al Futuro 3",
-          "inicio": "16:31",
-          "fin": "18:27",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Ant-Man: El Hombre Hormiga",
-          "inicio": "18:27",
-          "fin": "20:22",
-          "descripcion": ""
-        },
-        {
-          "nombre": "El diablo viste a la moda",
-          "inicio": "20:22",
-          "fin": "22:12",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Toy Story 5",
-          "inicio": "22:12",
-          "fin": "00:00",
-          "descripcion": ""
-        }
-      ],
+      "Jueves": [],
       "Viernes": [
         {
           "nombre": "Eternals",
