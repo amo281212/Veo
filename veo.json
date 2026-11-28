@@ -903,7 +903,14 @@
           "descripcion": ""
         }
       ],
-      "Domingo": []
+      "Domingo": [
+        {
+          "nombre": "Austin Powers: El agente internacional del misterio",
+          "inicio": "00:00",
+          "fin": "09:35",
+          "descripcion": ""
+        }
+      ]
     },
     "ENTComedy.cl": {
       "Lunes": [],
