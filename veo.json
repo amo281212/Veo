@@ -892,62 +892,7 @@
       "Martes": [],
       "Miércoles": [],
       "Jueves": [],
-      "Viernes": [
-        {
-          "nombre": "El planeta de los simios: Confrontación",
-          "inicio": "00:00",
-          "fin": "09:28",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Tío Buck al rescate",
-          "inicio": "09:28",
-          "fin": "11:07",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Cruella",
-          "inicio": "11:07",
-          "fin": "13:16",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Karate Kid",
-          "inicio": "13:16",
-          "fin": "15:35",
-          "descripcion": ""
-        },
-        {
-          "nombre": "El Sexto Sentido",
-          "inicio": "15:35",
-          "fin": "17:23",
-          "descripcion": ""
-        },
-        {
-          "nombre": "El rey león",
-          "inicio": "17:23",
-          "fin": "18:52",
-          "descripcion": ""
-        },
-        {
-          "nombre": "El diablo viste a la moda",
-          "inicio": "18:52",
-          "fin": "20:42",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Defending Your Life",
-          "inicio": "20:42",
-          "fin": "22:35",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Ace Ventura: Detective de Mascotas",
-          "inicio": "22:35",
-          "fin": "00:00",
-          "descripcion": ""
-        }
-      ],
+      "Viernes": [],
       "Sábado": [],
       "Domingo": []
     },
