@@ -1210,7 +1210,14 @@
       "Miércoles": [],
       "Jueves": [],
       "Viernes": [],
-      "Sábado": [],
+      "Sábado": [
+        {
+          "nombre": "Mujercitas",
+          "inicio": "12:04",
+          "fin": "14:21",
+          "descripcion": ""
+        }
+      ],
       "Domingo": []
     },
     "ENTExtreme.cl": {
