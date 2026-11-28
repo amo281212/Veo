@@ -120,272 +120,245 @@
     <display-name>TNT Series</display-name>
     <icon src="https://raw.githubusercontent.com/amo281212/logos-iptv/refs/heads/main/TNT%20SERIES.png"/>
   </channel>
-  <programme channel="ENTChannel.cl" start="20261126162900 -0300" stop="20261126184100 -0300">
-    <title lang="es">Star Wars: El despertar de la fuerza</title>
+  <programme channel="ENTChannel.cl" start="20261128124800 -0300" stop="20261128142200 -0300">
+    <title lang="es">La casa de muñecas de Gabby: La película</title>
   </programme>
-  <programme channel="ENTChannel.cl" start="20261126184100 -0300" stop="20261126210400 -0300">
-    <title lang="es">Capitán América: Civil War</title>
+  <programme channel="ENTChannel.cl" start="20261128142200 -0300" stop="20261128163200 -0300">
+    <title lang="es">Misión Imposible 5: Nación secreta</title>
   </programme>
-  <programme channel="ENTChannel.cl" start="20261126210400 -0300" stop="20261126233000 -0300">
-    <title lang="es">A.I. - Inteligencia Artificial</title>
+  <programme channel="ENTChannel.cl" start="20261128163200 -0300" stop="20261128181400 -0300">
+    <title lang="es">El gran Showman</title>
   </programme>
-  <programme channel="ENTChannel.cl" start="20261126233000 -0300" stop="20261127000000 -0300">
+  <programme channel="ENTChannel.cl" start="20261128181400 -0300" stop="20261128194800 -0300">
+    <title lang="es">Las guerreras k-pop</title>
+  </programme>
+  <programme channel="ENTChannel.cl" start="20261128194800 -0300" stop="20261128220600 -0300">
+    <title lang="es">Star Wars: El ascenso de Skywalker</title>
+  </programme>
+  <programme channel="ENTChannel.cl" start="20261128220600 -0300" stop="20261128233000 -0300">
+    <title lang="es">Detective por error</title>
+  </programme>
+  <programme channel="ENTChannel.cl" start="20261128233000 -0300" stop="20261129000000 -0300">
     <title lang="es">Los Simpson</title>
   </programme>
-  <programme channel="ENTComedy.cl" start="20261126161500 -0300" stop="20261126175000 -0300">
-    <title lang="es">Los Locos Addams II</title>
+  <programme channel="ENTComedy.cl" start="20261128125800 -0300" stop="20261128144300 -0300">
+    <title lang="es">Doc Hollywood</title>
   </programme>
-  <programme channel="ENTComedy.cl" start="20261126175000 -0300" stop="20261126193300 -0300">
-    <title lang="es">El día de la Marmota</title>
+  <programme channel="ENTComedy.cl" start="20261128144300 -0300" stop="20261128162000 -0300">
+    <title lang="es">Showtime</title>
   </programme>
-  <programme channel="ENTComedy.cl" start="20261126193300 -0300" stop="20261126211900 -0300">
-    <title lang="es">Sintonía de Amor</title>
+  <programme channel="ENTComedy.cl" start="20261128162000 -0300" stop="20261128180200 -0300">
+    <title lang="es">Hombres de Negro 3</title>
   </programme>
-  <programme channel="ENTComedy.cl" start="20261126211900 -0300" stop="20261126233000 -0300">
+  <programme channel="ENTComedy.cl" start="20261128180200 -0300" stop="20261128194000 -0300">
+    <title lang="es">La tierra perdida</title>
+  </programme>
+  <programme channel="ENTComedy.cl" start="20261128194000 -0300" stop="20261128212300 -0300">
+    <title lang="es">Pixeles</title>
+  </programme>
+  <programme channel="ENTComedy.cl" start="20261128212300 -0300" stop="20261128233000 -0300">
     <title lang="es">Cruella</title>
   </programme>
-  <programme channel="ENTComedy.cl" start="20261126233000 -0300" stop="20261127000000 -0300">
+  <programme channel="ENTComedy.cl" start="20261128233000 -0300" stop="20261129000000 -0300">
     <title lang="es">Smiling Friends</title>
   </programme>
-  <programme channel="ENTMovies.cl" start="20261126163100 -0300" stop="20261126182700 -0300">
-    <title lang="es">Volver al Futuro 3</title>
+  <programme channel="ENTMovies.cl" start="20261128113900 -0300" stop="20261128135700 -0300">
+    <title lang="es">La edad de la inocencia</title>
   </programme>
-  <programme channel="ENTMovies.cl" start="20261126182700 -0300" stop="20261126202200 -0300">
-    <title lang="es">Ant-Man: El Hombre Hormiga</title>
+  <programme channel="ENTMovies.cl" start="20261128135700 -0300" stop="20261128164000 -0300">
+    <title lang="es">Sin tiempo para morir</title>
   </programme>
-  <programme channel="ENTMovies.cl" start="20261126202200 -0300" stop="20261126221200 -0300">
-    <title lang="es">El diablo viste a la moda</title>
-  </programme>
-  <programme channel="ENTMovies.cl" start="20261126221200 -0300" stop="20261127000000 -0300">
-    <title lang="es">Toy Story 5</title>
-  </programme>
-  <programme channel="ENTDrama.cl" start="20261126153100 -0300" stop="20261126170900 -0300">
-    <title lang="es">Cars 3</title>
-  </programme>
-  <programme channel="ENTDrama.cl" start="20261126170900 -0300" stop="20261126183700 -0300">
-    <title lang="es">Asalto al camión blindado</title>
-  </programme>
-  <programme channel="ENTDrama.cl" start="20261126183700 -0300" stop="20261126202300 -0300">
-    <title lang="es">Rápido y Furioso</title>
-  </programme>
-  <programme channel="ENTDrama.cl" start="20261126202300 -0300" stop="20261126215700 -0300">
-    <title lang="es">Maléfica</title>
-  </programme>
-  <programme channel="ENTDrama.cl" start="20261126215700 -0300" stop="20261127000000 -0300">
-    <title lang="es">Ronin</title>
-  </programme>
-  <programme channel="ENTExtreme.cl" start="20261126151000 -0300" stop="20261126171300 -0300">
-    <title lang="es">Titanes del Pacífico</title>
-  </programme>
-  <programme channel="ENTExtreme.cl" start="20261126171300 -0300" stop="20261126191500 -0300">
-    <title lang="es">Piratas del Caribe 5: La venganza de Salazar</title>
-  </programme>
-  <programme channel="ENTExtreme.cl" start="20261126191500 -0300" stop="20261126205100 -0300">
-    <title lang="es">Furia de Titanes 2</title>
-  </programme>
-  <programme channel="ENTExtreme.cl" start="20261126205100 -0300" stop="20261126225400 -0300">
-    <title lang="es">Oblivion: El tiempo del olvido</title>
-  </programme>
-  <programme channel="ENTExtreme.cl" start="20261126225400 -0300" stop="20261127010000 -0300">
-    <title lang="es">Guardianes de la galaxia</title>
-  </programme>
-  <programme channel="HBO.cl" start="20261126010000 -0300" stop="20261126090000 -0300">
-    <title lang="es">En el Tornado</title>
-  </programme>
-  <programme channel="HBO.cl" start="20261126090000 -0300" stop="20261126110400 -0300">
-    <title lang="es">Luna de Miel en Familia</title>
-  </programme>
-  <programme channel="HBO.cl" start="20261126110400 -0300" stop="20261126132100 -0300">
-    <title lang="es">Parque Jurásico 2: El Mundo Perdido</title>
-  </programme>
-  <programme channel="HBO.cl" start="20261126132100 -0300" stop="20261126150800 -0300">
-    <title lang="es">Goat: La cabra que cambió el juego</title>
-  </programme>
-  <programme channel="HBO.cl" start="20261126150800 -0300" stop="20261126170000 -0300">
-    <title lang="es">Beetlejuice Beetlejuice</title>
-  </programme>
-  <programme channel="HBO.cl" start="20261126170000 -0300" stop="20261126190700 -0300">
-    <title lang="es">Escape bajo fuego</title>
-  </programme>
-  <programme channel="HBO.cl" start="20261126190700 -0300" stop="20261126221200 -0300">
-    <title lang="es">Batman</title>
-  </programme>
-  <programme channel="HBO.cl" start="20261126221200 -0300" stop="20261127000000 -0300">
-    <title lang="es">Tierras perdidas</title>
-  </programme>
-  <programme channel="HBO2.cl" start="20261126000000 -0300" stop="20261126090000 -0300">
-    <title lang="es">Hasta Que Amanezca</title>
-  </programme>
-  <programme channel="HBO2.cl" start="20261126090000 -0300" stop="20261126105500 -0300">
-    <title lang="es">Policias de repuesto</title>
-  </programme>
-  <programme channel="HBO2.cl" start="20261126105500 -0300" stop="20261126125500 -0300">
-    <title lang="es">Jack El Cazagigantes</title>
-  </programme>
-  <programme channel="HBO2.cl" start="20261126125500 -0300" stop="20261126132300 -0300">
-    <title lang="es">En busca de Harry</title>
-  </programme>
-  <programme channel="HBO2.cl" start="20261126132300 -0300" stop="20261126155300 -0300">
-    <title lang="es">Harry Potter y el Prisionero de Azkabán</title>
-  </programme>
-  <programme channel="HBO2.cl" start="20261126155300 -0300" stop="20261126172800 -0300">
-    <title lang="es">Tiburón de guerra</title>
-  </programme>
-  <programme channel="HBO2.cl" start="20261126172800 -0300" stop="20261126194000 -0300">
-    <title lang="es">Hamnet</title>
-  </programme>
-  <programme channel="HBO2.cl" start="20261126194000 -0300" stop="20261126222200 -0300">
-    <title lang="es">Duna</title>
-  </programme>
-  <programme channel="HBO2.cl" start="20261126222200 -0300" stop="20261127010000 -0300">
-    <title lang="es">Mujer Maravilla 1984</title>
-  </programme>
-  <programme channel="ENTChannel.cl" start="20261127000000 -0300" stop="20261127093300 -0300">
-    <title lang="es">Tornados</title>
-  </programme>
-  <programme channel="ENTChannel.cl" start="20261127093300 -0300" stop="20261127111500 -0300">
-    <title lang="es">Coco</title>
-  </programme>
-  <programme channel="ENTChannel.cl" start="20261127111500 -0300" stop="20261127131700 -0300">
-    <title lang="es">Inferno</title>
-  </programme>
-  <programme channel="ENTChannel.cl" start="20261127131700 -0300" stop="20261127152900 -0300">
-    <title lang="es">El Legado Bourne</title>
-  </programme>
-  <programme channel="ENTChannel.cl" start="20261127152900 -0300" stop="20261127173200 -0300">
-    <title lang="es">Diario de una pasión</title>
-  </programme>
-  <programme channel="ENTChannel.cl" start="20261127173200 -0300" stop="20261127193900 -0300">
-    <title lang="es">Top Gun: Maverick</title>
-  </programme>
-  <programme channel="ENTChannel.cl" start="20261127193900 -0300" stop="20261127210800 -0300">
-    <title lang="es">Kung Fu Panda 3</title>
-  </programme>
-  <programme channel="ENTChannel.cl" start="20261127210800 -0300" stop="20261127233000 -0300">
-    <title lang="es">Hook: El regreso del Capitán Garfio</title>
-  </programme>
-  <programme channel="ENTChannel.cl" start="20261127233000 -0300" stop="20261128000000 -0300">
-    <title lang="es">Los Simpson</title>
-  </programme>
-  <programme channel="ENTComedy.cl" start="20261127000000 -0300" stop="20261127092900 -0300">
-    <title lang="es">Dinosaurios</title>
-  </programme>
-  <programme channel="ENTComedy.cl" start="20261127092900 -0300" stop="20261127095800 -0300">
-    <title lang="es">La niñera</title>
-  </programme>
-  <programme channel="ENTComedy.cl" start="20261127095800 -0300" stop="20261127102900 -0300">
-    <title lang="es">El chapulín colorado</title>
-  </programme>
-  <programme channel="ENTComedy.cl" start="20261127102900 -0300" stop="20261127105900 -0300">
-    <title lang="es">ALF</title>
-  </programme>
-  <programme channel="ENTComedy.cl" start="20261127105900 -0300" stop="20261127112800 -0300">
-    <title lang="es">Malcolm</title>
-  </programme>
-  <programme channel="ENTComedy.cl" start="20261127112800 -0300" stop="20261127115800 -0300">
-    <title lang="es">Friends</title>
-  </programme>
-  <programme channel="ENTComedy.cl" start="20261127115800 -0300" stop="20261127122900 -0300">
-    <title lang="es">El chavo</title>
-  </programme>
-  <programme channel="ENTComedy.cl" start="20261127122900 -0300" stop="20261127125900 -0300">
-    <title lang="es">Los Simpson</title>
-  </programme>
-  <programme channel="ENTComedy.cl" start="20261127125900 -0300" stop="20261127143500 -0300">
-    <title lang="es">(500) días con ella</title>
-  </programme>
-  <programme channel="ENTComedy.cl" start="20261127143500 -0300" stop="20261127161500 -0300">
-    <title lang="es">Jack Frost</title>
-  </programme>
-  <programme channel="ENTComedy.cl" start="20261127161500 -0300" stop="20261127175300 -0300">
-    <title lang="es">Todopoderoso</title>
-  </programme>
-  <programme channel="ENTComedy.cl" start="20261127175300 -0300" stop="20261127200600 -0300">
-    <title lang="es">Rápidos y Furiosos: Hobbs y Shaw</title>
-  </programme>
-  <programme channel="ENTComedy.cl" start="20261127200600 -0300" stop="20261127220000 -0300">
-    <title lang="es">Wonka</title>
-  </programme>
-  <programme channel="ENTComedy.cl" start="20261127220000 -0300" stop="20261127233000 -0300">
-    <title lang="es">Kung Fu Panda 2</title>
-  </programme>
-  <programme channel="ENTComedy.cl" start="20261127233000 -0300" stop="20261128000000 -0300">
-    <title lang="es">Smiling Friends</title>
-  </programme>
-  <programme channel="ENTMovies.cl" start="20261127000000 -0300" stop="20261127103800 -0300">
-    <title lang="es">Eternals</title>
-  </programme>
-  <programme channel="ENTMovies.cl" start="20261127103800 -0300" stop="20261127124400 -0300">
-    <title lang="es">A él no le gustas tanto</title>
-  </programme>
-  <programme channel="ENTMovies.cl" start="20261127124400 -0300" stop="20261127143500 -0300">
-    <title lang="es">Bourne: El Ultimátum</title>
-  </programme>
-  <programme channel="ENTMovies.cl" start="20261127143500 -0300" stop="20261127165000 -0300">
-    <title lang="es">Wolverine: Inmortal</title>
-  </programme>
-  <programme channel="ENTMovies.cl" start="20261127165000 -0300" stop="20261127182500 -0300">
-    <title lang="es">Las brujas</title>
-  </programme>
-  <programme channel="ENTMovies.cl" start="20261127182500 -0300" stop="20261127201200 -0300">
-    <title lang="es">La propuesta</title>
-  </programme>
-  <programme channel="ENTMovies.cl" start="20261127201200 -0300" stop="20261127215600 -0300">
-    <title lang="es">Los Cazafantasmas</title>
-  </programme>
-  <programme channel="ENTMovies.cl" start="20261127215600 -0300" stop="20261128000000 -0300">
-    <title lang="es">Ghostbusters: Apocalipsis Fantasma</title>
-  </programme>
-  <programme channel="ENTDrama.cl" start="20261127000000 -0300" stop="20261127092800 -0300">
-    <title lang="es">El planeta de los simios: Confrontación</title>
-  </programme>
-  <programme channel="ENTDrama.cl" start="20261127092800 -0300" stop="20261127110700 -0300">
-    <title lang="es">Tío Buck al rescate</title>
-  </programme>
-  <programme channel="ENTDrama.cl" start="20261127110700 -0300" stop="20261127131600 -0300">
-    <title lang="es">Cruella</title>
-  </programme>
-  <programme channel="ENTDrama.cl" start="20261127131600 -0300" stop="20261127153500 -0300">
-    <title lang="es">Karate Kid</title>
-  </programme>
-  <programme channel="ENTDrama.cl" start="20261127153500 -0300" stop="20261127172300 -0300">
-    <title lang="es">El Sexto Sentido</title>
-  </programme>
-  <programme channel="ENTDrama.cl" start="20261127172300 -0300" stop="20261127185200 -0300">
-    <title lang="es">El rey león</title>
-  </programme>
-  <programme channel="ENTDrama.cl" start="20261127185200 -0300" stop="20261127204200 -0300">
-    <title lang="es">El diablo viste a la moda</title>
-  </programme>
-  <programme channel="ENTDrama.cl" start="20261127204200 -0300" stop="20261127223500 -0300">
-    <title lang="es">Defending Your Life</title>
-  </programme>
-  <programme channel="ENTDrama.cl" start="20261127223500 -0300" stop="20261128000000 -0300">
-    <title lang="es">Ace Ventura: Detective de Mascotas</title>
-  </programme>
-  <programme channel="ENTExtreme.cl" start="20261127010000 -0300" stop="20261127104600 -0300">
-    <title lang="es">Maze Runner: La cura mortal</title>
-  </programme>
-  <programme channel="ENTExtreme.cl" start="20261127104600 -0300" stop="20261127124900 -0300">
-    <title lang="es">Iron Man</title>
-  </programme>
-  <programme channel="ENTExtreme.cl" start="20261127124900 -0300" stop="20261127145700 -0300">
-    <title lang="es">Tiburón</title>
-  </programme>
-  <programme channel="ENTExtreme.cl" start="20261127145700 -0300" stop="20261127164000 -0300">
-    <title lang="es">Horizonte Profundo</title>
-  </programme>
-  <programme channel="ENTExtreme.cl" start="20261127164000 -0300" stop="20261127184300 -0300">
-    <title lang="es">Ahora son 13</title>
-  </programme>
-  <programme channel="ENTExtreme.cl" start="20261127184300 -0300" stop="20261127202500 -0300">
+  <programme channel="ENTMovies.cl" start="20261128164000 -0300" stop="20261128182300 -0300">
     <title lang="es">La trampa</title>
   </programme>
-  <programme channel="ENTExtreme.cl" start="20261127202500 -0300" stop="20261127223500 -0300">
-    <title lang="es">Black Widow</title>
+  <programme channel="ENTMovies.cl" start="20261128182300 -0300" stop="20261128200000 -0300">
+    <title lang="es">Los tipos malos 2</title>
   </programme>
-  <programme channel="ENTExtreme.cl" start="20261127223500 -0300" stop="20261128000000 -0300">
-    <title lang="es">Batman Inicia</title>
+  <programme channel="ENTMovies.cl" start="20261128200000 -0300" stop="20261128221300 -0300">
+    <title lang="es">Rápidos y Furiosos: Hobbs y Shaw</title>
+  </programme>
+  <programme channel="ENTMovies.cl" start="20261128221300 -0300" stop="20261129000000 -0300">
+    <title lang="es">S.O.S. Vecinos al ataque</title>
+  </programme>
+  <programme channel="ENTDrama.cl" start="20261128120400 -0300" stop="20261128142100 -0300">
+    <title lang="es">Mujercitas</title>
+  </programme>
+  <programme channel="ENTDrama.cl" start="20261128142100 -0300" stop="20261128155400 -0300">
+    <title lang="es">Rebeldes</title>
+  </programme>
+  <programme channel="ENTDrama.cl" start="20261128155400 -0300" stop="20261128174100 -0300">
+    <title lang="es">Contagio</title>
+  </programme>
+  <programme channel="ENTDrama.cl" start="20261128174100 -0300" stop="20261128195400 -0300">
+    <title lang="es">Capitán de mar y guerra: La costa más lejana del mundo</title>
+  </programme>
+  <programme channel="ENTDrama.cl" start="20261128195400 -0300" stop="20261128215300 -0300">
+    <title lang="es">Everest</title>
+  </programme>
+  <programme channel="ENTDrama.cl" start="20261128215300 -0300" stop="20261129000000 -0300">
+    <title lang="es">Una aventura extraordinaria</title>
+  </programme>
+  <programme channel="ENTExtreme.cl" start="20261128123000 -0300" stop="20261128145900 -0300">
+    <title lang="es">Indiana Jones y el dial del destino</title>
+  </programme>
+  <programme channel="ENTExtreme.cl" start="20261128145900 -0300" stop="20261128170200 -0300">
+    <title lang="es">Terminator: Génesis</title>
+  </programme>
+  <programme channel="ENTExtreme.cl" start="20261128170200 -0300" stop="20261128194400 -0300">
+    <title lang="es">Transformers: La era de la extinción</title>
+  </programme>
+  <programme channel="ENTExtreme.cl" start="20261128194400 -0300" stop="20261128230000 -0300">
+    <title lang="es">El señor de los anillos: El retorno del rey</title>
+  </programme>
+  <programme channel="ENTExtreme.cl" start="20261128230000 -0300" stop="20261129010000 -0300">
+    <title lang="es">Megalodón</title>
+  </programme>
+  <programme channel="ENTChannel.cl" start="20261129000000 -0300" stop="20261129093500 -0300">
+    <title lang="es">Austin Powers: El agente internacional del misterio</title>
+  </programme>
+  <programme channel="ENTChannel.cl" start="20261129093500 -0300" stop="20261129111900 -0300">
+    <title lang="es">La llave maestra</title>
+  </programme>
+  <programme channel="ENTChannel.cl" start="20261129111900 -0300" stop="20261129130800 -0300">
+    <title lang="es">Mamma Mia!</title>
+  </programme>
+  <programme channel="ENTChannel.cl" start="20261129130800 -0300" stop="20261129151000 -0300">
+    <title lang="es">Iron Man</title>
+  </programme>
+  <programme channel="ENTChannel.cl" start="20261129151000 -0300" stop="20261129171300 -0300">
+    <title lang="es">Rocky</title>
+  </programme>
+  <programme channel="ENTChannel.cl" start="20261129171300 -0300" stop="20261129185900 -0300">
+    <title lang="es">Titanes del Pacífico: La insurrección</title>
+  </programme>
+  <programme channel="ENTChannel.cl" start="20261129185900 -0300" stop="20261129213100 -0300">
+    <title lang="es">Transformers 5: El último caballero</title>
+  </programme>
+  <programme channel="ENTChannel.cl" start="20261129213100 -0300" stop="20261129233000 -0300">
+    <title lang="es">Luna de miel en familia</title>
+  </programme>
+  <programme channel="ENTChannel.cl" start="20261129233000 -0300" stop="20261130000000 -0300">
+    <title lang="es">Los Simpson</title>
+  </programme>
+  <programme channel="ENTComedy.cl" start="20261129000000 -0300" stop="20261129092800 -0300">
+    <title lang="es">Dinosaurios</title>
+  </programme>
+  <programme channel="ENTComedy.cl" start="20261129092800 -0300" stop="20261129100000 -0300">
+    <title lang="es">La niñera</title>
+  </programme>
+  <programme channel="ENTComedy.cl" start="20261129100000 -0300" stop="20261129103000 -0300">
+    <title lang="es">El chapulín colorado</title>
+  </programme>
+  <programme channel="ENTComedy.cl" start="20261129103000 -0300" stop="20261129110000 -0300">
+    <title lang="es">ALF</title>
+  </programme>
+  <programme channel="ENTComedy.cl" start="20261129110000 -0300" stop="20261129113000 -0300">
+    <title lang="es">Malcolm el de en medio</title>
+  </programme>
+  <programme channel="ENTComedy.cl" start="20261129113000 -0300" stop="20261129120000 -0300">
+    <title lang="es">Friends</title>
+  </programme>
+  <programme channel="ENTComedy.cl" start="20261129120000 -0300" stop="20261129123000 -0300">
+    <title lang="es">El chavo</title>
+  </programme>
+  <programme channel="ENTComedy.cl" start="20261129123000 -0300" stop="20261129130000 -0300">
+    <title lang="es">Los Simpson</title>
+  </programme>
+  <programme channel="ENTComedy.cl" start="20261129130000 -0300" stop="20261129143200 -0300">
+    <title lang="es">Intensamente</title>
+  </programme>
+  <programme channel="ENTComedy.cl" start="20261129143200 -0300" stop="20261129162000 -0300">
+    <title lang="es">Cantando bajo la lluvia</title>
+  </programme>
+  <programme channel="ENTComedy.cl" start="20261129162000 -0300" stop="20261129175900 -0300">
+    <title lang="es">Monsters University</title>
+  </programme>
+  <programme channel="ENTComedy.cl" start="20261129175900 -0300" stop="20261129192800 -0300">
+    <title lang="es">Shrek 4: Para siempre</title>
+  </programme>
+  <programme channel="ENTComedy.cl" start="20261129192800 -0300" stop="20261129212500 -0300">
+    <title lang="es">Volver al futuro</title>
+  </programme>
+  <programme channel="ENTComedy.cl" start="20261129212500 -0300" stop="20261129233000 -0300">
+    <title lang="es">Jumanji: En la selva</title>
+  </programme>
+  <programme channel="ENTComedy.cl" start="20261129233000 -0300" stop="20261130000000 -0300">
+    <title lang="es">Smiling Friends</title>
+  </programme>
+  <programme channel="ENTMovies.cl" start="20261129000000 -0300" stop="20261129091200 -0300">
+    <title lang="es">Titanic</title>
+  </programme>
+  <programme channel="ENTMovies.cl" start="20261129091200 -0300" stop="20261129111700 -0300">
+    <title lang="es">La guerra de las galaxias</title>
+  </programme>
+  <programme channel="ENTMovies.cl" start="20261129111700 -0300" stop="20261129130500 -0300">
+    <title lang="es">Los reyes de la calle Mulberry: ¡Que reine el amor!</title>
+  </programme>
+  <programme channel="ENTMovies.cl" start="20261129130500 -0300" stop="20261129145100 -0300">
+    <title lang="es">Rápido y Furioso</title>
+  </programme>
+  <programme channel="ENTMovies.cl" start="20261129145100 -0300" stop="20261129164000 -0300">
+    <title lang="es">Una noche en el museo</title>
+  </programme>
+  <programme channel="ENTMovies.cl" start="20261129164000 -0300" stop="20261129181700 -0300">
+    <title lang="es">La nana mágica: Nanny McPhee</title>
+  </programme>
+  <programme channel="ENTMovies.cl" start="20261129181700 -0300" stop="20261129205800 -0300">
+    <title lang="es">Avatar</title>
+  </programme>
+  <programme channel="ENTMovies.cl" start="20261129205800 -0300" stop="20261129220400 -0300">
+    <title lang="es">Lilo y Stitch 2: Stitch en cortocircuito</title>
+  </programme>
+  <programme channel="ENTMovies.cl" start="20261129220400 -0300" stop="20261130000000 -0300">
+    <title lang="es">Barbie</title>
+  </programme>
+  <programme channel="ENTDrama.cl" start="20261129000000 -0300" stop="20261129091900 -0300">
+    <title lang="es">Jack Reacher: Bajo la mira</title>
+  </programme>
+  <programme channel="ENTDrama.cl" start="20261129091900 -0300" stop="20261129115700 -0300">
+    <title lang="es">Elvis</title>
+  </programme>
+  <programme channel="ENTDrama.cl" start="20261129115700 -0300" stop="20261129142000 -0300">
+    <title lang="es">A. I. - Inteligencia Artificial</title>
+  </programme>
+  <programme channel="ENTDrama.cl" start="20261129142000 -0300" stop="20261129161200 -0300">
+    <title lang="es">Barry Seal: Sólo en América</title>
+  </programme>
+  <programme channel="ENTDrama.cl" start="20261129161200 -0300" stop="20261129182700 -0300">
+    <title lang="es">El gran Gatsby</title>
+  </programme>
+  <programme channel="ENTDrama.cl" start="20261129182700 -0300" stop="20261129203400 -0300">
+    <title lang="es">Batman</title>
+  </programme>
+  <programme channel="ENTDrama.cl" start="20261129203400 -0300" stop="20261129221900 -0300">
+    <title lang="es">El joven manos de tijera</title>
+  </programme>
+  <programme channel="ENTDrama.cl" start="20261129221900 -0300" stop="20261130000000 -0300">
+    <title lang="es">Alguien como tú</title>
+  </programme>
+  <programme channel="ENTExtreme.cl" start="20261129010000 -0300" stop="20261129105100 -0300">
+    <title lang="es">El señor de los anillos: Las dos torres</title>
+  </programme>
+  <programme channel="ENTExtreme.cl" start="20261129105100 -0300" stop="20261129123000 -0300">
+    <title lang="es">The Marvels</title>
+  </programme>
+  <programme channel="ENTExtreme.cl" start="20261129123000 -0300" stop="20261129143700 -0300">
+    <title lang="es">Karate Kid</title>
+  </programme>
+  <programme channel="ENTExtreme.cl" start="20261129143700 -0300" stop="20261129162300 -0300">
+    <title lang="es">Dunkerque</title>
+  </programme>
+  <programme channel="ENTExtreme.cl" start="20261129162300 -0300" stop="20261129182000 -0300">
+    <title lang="es">Creed 3</title>
+  </programme>
+  <programme channel="ENTExtreme.cl" start="20261129182000 -0300" stop="20261129201600 -0300">
+    <title lang="es">Los cazadores del arca perdida</title>
+  </programme>
+  <programme channel="ENTExtreme.cl" start="20261129201600 -0300" stop="20261129221600 -0300">
+    <title lang="es">Guardianes de la galaxia</title>
+  </programme>
+  <programme channel="ENTExtreme.cl" start="20261129221600 -0300" stop="20261130000000 -0300">
+    <title lang="es">Dr. Cable: El desastre llama a la puerta</title>
   </programme>
   <programme channel="HBO.cl" start="20261130000000 -0300" stop="20261130090000 -0300">
     <title lang="es">Definitivamente, Tal Vez</title>
@@ -552,75 +525,6 @@
   <programme channel="HBO2.cl" start="20261202213600 -0300" stop="20261203000000 -0300">
     <title lang="es">Cumbres borrascosas</title>
   </programme>
-  <programme channel="ENTChannel.cl" start="20261203162900 -0300" stop="20261203184100 -0300">
-    <title lang="es">Star Wars: El despertar de la fuerza</title>
-  </programme>
-  <programme channel="ENTChannel.cl" start="20261203184100 -0300" stop="20261203210400 -0300">
-    <title lang="es">Capitán América: Civil War</title>
-  </programme>
-  <programme channel="ENTChannel.cl" start="20261203210400 -0300" stop="20261203233000 -0300">
-    <title lang="es">A.I. - Inteligencia Artificial</title>
-  </programme>
-  <programme channel="ENTChannel.cl" start="20261203233000 -0300" stop="20261204000000 -0300">
-    <title lang="es">Los Simpson</title>
-  </programme>
-  <programme channel="ENTComedy.cl" start="20261203161500 -0300" stop="20261203175000 -0300">
-    <title lang="es">Los Locos Addams II</title>
-  </programme>
-  <programme channel="ENTComedy.cl" start="20261203175000 -0300" stop="20261203193300 -0300">
-    <title lang="es">El día de la Marmota</title>
-  </programme>
-  <programme channel="ENTComedy.cl" start="20261203193300 -0300" stop="20261203211900 -0300">
-    <title lang="es">Sintonía de Amor</title>
-  </programme>
-  <programme channel="ENTComedy.cl" start="20261203211900 -0300" stop="20261203233000 -0300">
-    <title lang="es">Cruella</title>
-  </programme>
-  <programme channel="ENTComedy.cl" start="20261203233000 -0300" stop="20261204000000 -0300">
-    <title lang="es">Smiling Friends</title>
-  </programme>
-  <programme channel="ENTMovies.cl" start="20261203163100 -0300" stop="20261203182700 -0300">
-    <title lang="es">Volver al Futuro 3</title>
-  </programme>
-  <programme channel="ENTMovies.cl" start="20261203182700 -0300" stop="20261203202200 -0300">
-    <title lang="es">Ant-Man: El Hombre Hormiga</title>
-  </programme>
-  <programme channel="ENTMovies.cl" start="20261203202200 -0300" stop="20261203221200 -0300">
-    <title lang="es">El diablo viste a la moda</title>
-  </programme>
-  <programme channel="ENTMovies.cl" start="20261203221200 -0300" stop="20261204000000 -0300">
-    <title lang="es">Toy Story 5</title>
-  </programme>
-  <programme channel="ENTDrama.cl" start="20261203153100 -0300" stop="20261203170900 -0300">
-    <title lang="es">Cars 3</title>
-  </programme>
-  <programme channel="ENTDrama.cl" start="20261203170900 -0300" stop="20261203183700 -0300">
-    <title lang="es">Asalto al camión blindado</title>
-  </programme>
-  <programme channel="ENTDrama.cl" start="20261203183700 -0300" stop="20261203202300 -0300">
-    <title lang="es">Rápido y Furioso</title>
-  </programme>
-  <programme channel="ENTDrama.cl" start="20261203202300 -0300" stop="20261203215700 -0300">
-    <title lang="es">Maléfica</title>
-  </programme>
-  <programme channel="ENTDrama.cl" start="20261203215700 -0300" stop="20261204000000 -0300">
-    <title lang="es">Ronin</title>
-  </programme>
-  <programme channel="ENTExtreme.cl" start="20261203151000 -0300" stop="20261203171300 -0300">
-    <title lang="es">Titanes del Pacífico</title>
-  </programme>
-  <programme channel="ENTExtreme.cl" start="20261203171300 -0300" stop="20261203191500 -0300">
-    <title lang="es">Piratas del Caribe 5: La venganza de Salazar</title>
-  </programme>
-  <programme channel="ENTExtreme.cl" start="20261203191500 -0300" stop="20261203205100 -0300">
-    <title lang="es">Furia de Titanes 2</title>
-  </programme>
-  <programme channel="ENTExtreme.cl" start="20261203205100 -0300" stop="20261203225400 -0300">
-    <title lang="es">Oblivion: El tiempo del olvido</title>
-  </programme>
-  <programme channel="ENTExtreme.cl" start="20261203225400 -0300" stop="20261204010000 -0300">
-    <title lang="es">Guardianes de la galaxia</title>
-  </programme>
   <programme channel="HBO.cl" start="20261203010000 -0300" stop="20261203090000 -0300">
     <title lang="es">En el Tornado</title>
   </programme>
@@ -672,152 +576,245 @@
   <programme channel="HBO2.cl" start="20261203222200 -0300" stop="20261204010000 -0300">
     <title lang="es">Mujer Maravilla 1984</title>
   </programme>
-  <programme channel="ENTChannel.cl" start="20261204000000 -0300" stop="20261204093300 -0300">
-    <title lang="es">Tornados</title>
+  <programme channel="ENTChannel.cl" start="20261205124800 -0300" stop="20261205142200 -0300">
+    <title lang="es">La casa de muñecas de Gabby: La película</title>
   </programme>
-  <programme channel="ENTChannel.cl" start="20261204093300 -0300" stop="20261204111500 -0300">
-    <title lang="es">Coco</title>
+  <programme channel="ENTChannel.cl" start="20261205142200 -0300" stop="20261205163200 -0300">
+    <title lang="es">Misión Imposible 5: Nación secreta</title>
   </programme>
-  <programme channel="ENTChannel.cl" start="20261204111500 -0300" stop="20261204131700 -0300">
-    <title lang="es">Inferno</title>
+  <programme channel="ENTChannel.cl" start="20261205163200 -0300" stop="20261205181400 -0300">
+    <title lang="es">El gran Showman</title>
   </programme>
-  <programme channel="ENTChannel.cl" start="20261204131700 -0300" stop="20261204152900 -0300">
-    <title lang="es">El Legado Bourne</title>
+  <programme channel="ENTChannel.cl" start="20261205181400 -0300" stop="20261205194800 -0300">
+    <title lang="es">Las guerreras k-pop</title>
   </programme>
-  <programme channel="ENTChannel.cl" start="20261204152900 -0300" stop="20261204173200 -0300">
-    <title lang="es">Diario de una pasión</title>
+  <programme channel="ENTChannel.cl" start="20261205194800 -0300" stop="20261205220600 -0300">
+    <title lang="es">Star Wars: El ascenso de Skywalker</title>
   </programme>
-  <programme channel="ENTChannel.cl" start="20261204173200 -0300" stop="20261204193900 -0300">
-    <title lang="es">Top Gun: Maverick</title>
+  <programme channel="ENTChannel.cl" start="20261205220600 -0300" stop="20261205233000 -0300">
+    <title lang="es">Detective por error</title>
   </programme>
-  <programme channel="ENTChannel.cl" start="20261204193900 -0300" stop="20261204210800 -0300">
-    <title lang="es">Kung Fu Panda 3</title>
-  </programme>
-  <programme channel="ENTChannel.cl" start="20261204210800 -0300" stop="20261204233000 -0300">
-    <title lang="es">Hook: El regreso del Capitán Garfio</title>
-  </programme>
-  <programme channel="ENTChannel.cl" start="20261204233000 -0300" stop="20261205000000 -0300">
+  <programme channel="ENTChannel.cl" start="20261205233000 -0300" stop="20261206000000 -0300">
     <title lang="es">Los Simpson</title>
   </programme>
-  <programme channel="ENTComedy.cl" start="20261204000000 -0300" stop="20261204092900 -0300">
-    <title lang="es">Dinosaurios</title>
+  <programme channel="ENTComedy.cl" start="20261205125800 -0300" stop="20261205144300 -0300">
+    <title lang="es">Doc Hollywood</title>
   </programme>
-  <programme channel="ENTComedy.cl" start="20261204092900 -0300" stop="20261204095800 -0300">
-    <title lang="es">La niñera</title>
+  <programme channel="ENTComedy.cl" start="20261205144300 -0300" stop="20261205162000 -0300">
+    <title lang="es">Showtime</title>
   </programme>
-  <programme channel="ENTComedy.cl" start="20261204095800 -0300" stop="20261204102900 -0300">
-    <title lang="es">El chapulín colorado</title>
+  <programme channel="ENTComedy.cl" start="20261205162000 -0300" stop="20261205180200 -0300">
+    <title lang="es">Hombres de Negro 3</title>
   </programme>
-  <programme channel="ENTComedy.cl" start="20261204102900 -0300" stop="20261204105900 -0300">
-    <title lang="es">ALF</title>
+  <programme channel="ENTComedy.cl" start="20261205180200 -0300" stop="20261205194000 -0300">
+    <title lang="es">La tierra perdida</title>
   </programme>
-  <programme channel="ENTComedy.cl" start="20261204105900 -0300" stop="20261204112800 -0300">
-    <title lang="es">Malcolm</title>
+  <programme channel="ENTComedy.cl" start="20261205194000 -0300" stop="20261205212300 -0300">
+    <title lang="es">Pixeles</title>
   </programme>
-  <programme channel="ENTComedy.cl" start="20261204112800 -0300" stop="20261204115800 -0300">
-    <title lang="es">Friends</title>
-  </programme>
-  <programme channel="ENTComedy.cl" start="20261204115800 -0300" stop="20261204122900 -0300">
-    <title lang="es">El chavo</title>
-  </programme>
-  <programme channel="ENTComedy.cl" start="20261204122900 -0300" stop="20261204125900 -0300">
-    <title lang="es">Los Simpson</title>
-  </programme>
-  <programme channel="ENTComedy.cl" start="20261204125900 -0300" stop="20261204143500 -0300">
-    <title lang="es">(500) días con ella</title>
-  </programme>
-  <programme channel="ENTComedy.cl" start="20261204143500 -0300" stop="20261204161500 -0300">
-    <title lang="es">Jack Frost</title>
-  </programme>
-  <programme channel="ENTComedy.cl" start="20261204161500 -0300" stop="20261204175300 -0300">
-    <title lang="es">Todopoderoso</title>
-  </programme>
-  <programme channel="ENTComedy.cl" start="20261204175300 -0300" stop="20261204200600 -0300">
-    <title lang="es">Rápidos y Furiosos: Hobbs y Shaw</title>
-  </programme>
-  <programme channel="ENTComedy.cl" start="20261204200600 -0300" stop="20261204220000 -0300">
-    <title lang="es">Wonka</title>
-  </programme>
-  <programme channel="ENTComedy.cl" start="20261204220000 -0300" stop="20261204233000 -0300">
-    <title lang="es">Kung Fu Panda 2</title>
-  </programme>
-  <programme channel="ENTComedy.cl" start="20261204233000 -0300" stop="20261205000000 -0300">
-    <title lang="es">Smiling Friends</title>
-  </programme>
-  <programme channel="ENTMovies.cl" start="20261204000000 -0300" stop="20261204103800 -0300">
-    <title lang="es">Eternals</title>
-  </programme>
-  <programme channel="ENTMovies.cl" start="20261204103800 -0300" stop="20261204124400 -0300">
-    <title lang="es">A él no le gustas tanto</title>
-  </programme>
-  <programme channel="ENTMovies.cl" start="20261204124400 -0300" stop="20261204143500 -0300">
-    <title lang="es">Bourne: El Ultimátum</title>
-  </programme>
-  <programme channel="ENTMovies.cl" start="20261204143500 -0300" stop="20261204165000 -0300">
-    <title lang="es">Wolverine: Inmortal</title>
-  </programme>
-  <programme channel="ENTMovies.cl" start="20261204165000 -0300" stop="20261204182500 -0300">
-    <title lang="es">Las brujas</title>
-  </programme>
-  <programme channel="ENTMovies.cl" start="20261204182500 -0300" stop="20261204201200 -0300">
-    <title lang="es">La propuesta</title>
-  </programme>
-  <programme channel="ENTMovies.cl" start="20261204201200 -0300" stop="20261204215600 -0300">
-    <title lang="es">Los Cazafantasmas</title>
-  </programme>
-  <programme channel="ENTMovies.cl" start="20261204215600 -0300" stop="20261205000000 -0300">
-    <title lang="es">Ghostbusters: Apocalipsis Fantasma</title>
-  </programme>
-  <programme channel="ENTDrama.cl" start="20261204000000 -0300" stop="20261204092800 -0300">
-    <title lang="es">El planeta de los simios: Confrontación</title>
-  </programme>
-  <programme channel="ENTDrama.cl" start="20261204092800 -0300" stop="20261204110700 -0300">
-    <title lang="es">Tío Buck al rescate</title>
-  </programme>
-  <programme channel="ENTDrama.cl" start="20261204110700 -0300" stop="20261204131600 -0300">
+  <programme channel="ENTComedy.cl" start="20261205212300 -0300" stop="20261205233000 -0300">
     <title lang="es">Cruella</title>
   </programme>
-  <programme channel="ENTDrama.cl" start="20261204131600 -0300" stop="20261204153500 -0300">
-    <title lang="es">Karate Kid</title>
+  <programme channel="ENTComedy.cl" start="20261205233000 -0300" stop="20261206000000 -0300">
+    <title lang="es">Smiling Friends</title>
   </programme>
-  <programme channel="ENTDrama.cl" start="20261204153500 -0300" stop="20261204172300 -0300">
-    <title lang="es">El Sexto Sentido</title>
+  <programme channel="ENTMovies.cl" start="20261205113900 -0300" stop="20261205135700 -0300">
+    <title lang="es">La edad de la inocencia</title>
   </programme>
-  <programme channel="ENTDrama.cl" start="20261204172300 -0300" stop="20261204185200 -0300">
-    <title lang="es">El rey león</title>
+  <programme channel="ENTMovies.cl" start="20261205135700 -0300" stop="20261205164000 -0300">
+    <title lang="es">Sin tiempo para morir</title>
   </programme>
-  <programme channel="ENTDrama.cl" start="20261204185200 -0300" stop="20261204204200 -0300">
-    <title lang="es">El diablo viste a la moda</title>
-  </programme>
-  <programme channel="ENTDrama.cl" start="20261204204200 -0300" stop="20261204223500 -0300">
-    <title lang="es">Defending Your Life</title>
-  </programme>
-  <programme channel="ENTDrama.cl" start="20261204223500 -0300" stop="20261205000000 -0300">
-    <title lang="es">Ace Ventura: Detective de Mascotas</title>
-  </programme>
-  <programme channel="ENTExtreme.cl" start="20261204010000 -0300" stop="20261204104600 -0300">
-    <title lang="es">Maze Runner: La cura mortal</title>
-  </programme>
-  <programme channel="ENTExtreme.cl" start="20261204104600 -0300" stop="20261204124900 -0300">
-    <title lang="es">Iron Man</title>
-  </programme>
-  <programme channel="ENTExtreme.cl" start="20261204124900 -0300" stop="20261204145700 -0300">
-    <title lang="es">Tiburón</title>
-  </programme>
-  <programme channel="ENTExtreme.cl" start="20261204145700 -0300" stop="20261204164000 -0300">
-    <title lang="es">Horizonte Profundo</title>
-  </programme>
-  <programme channel="ENTExtreme.cl" start="20261204164000 -0300" stop="20261204184300 -0300">
-    <title lang="es">Ahora son 13</title>
-  </programme>
-  <programme channel="ENTExtreme.cl" start="20261204184300 -0300" stop="20261204202500 -0300">
+  <programme channel="ENTMovies.cl" start="20261205164000 -0300" stop="20261205182300 -0300">
     <title lang="es">La trampa</title>
   </programme>
-  <programme channel="ENTExtreme.cl" start="20261204202500 -0300" stop="20261204223500 -0300">
-    <title lang="es">Black Widow</title>
+  <programme channel="ENTMovies.cl" start="20261205182300 -0300" stop="20261205200000 -0300">
+    <title lang="es">Los tipos malos 2</title>
   </programme>
-  <programme channel="ENTExtreme.cl" start="20261204223500 -0300" stop="20261205000000 -0300">
-    <title lang="es">Batman Inicia</title>
+  <programme channel="ENTMovies.cl" start="20261205200000 -0300" stop="20261205221300 -0300">
+    <title lang="es">Rápidos y Furiosos: Hobbs y Shaw</title>
+  </programme>
+  <programme channel="ENTMovies.cl" start="20261205221300 -0300" stop="20261206000000 -0300">
+    <title lang="es">S.O.S. Vecinos al ataque</title>
+  </programme>
+  <programme channel="ENTDrama.cl" start="20261205120400 -0300" stop="20261205142100 -0300">
+    <title lang="es">Mujercitas</title>
+  </programme>
+  <programme channel="ENTDrama.cl" start="20261205142100 -0300" stop="20261205155400 -0300">
+    <title lang="es">Rebeldes</title>
+  </programme>
+  <programme channel="ENTDrama.cl" start="20261205155400 -0300" stop="20261205174100 -0300">
+    <title lang="es">Contagio</title>
+  </programme>
+  <programme channel="ENTDrama.cl" start="20261205174100 -0300" stop="20261205195400 -0300">
+    <title lang="es">Capitán de mar y guerra: La costa más lejana del mundo</title>
+  </programme>
+  <programme channel="ENTDrama.cl" start="20261205195400 -0300" stop="20261205215300 -0300">
+    <title lang="es">Everest</title>
+  </programme>
+  <programme channel="ENTDrama.cl" start="20261205215300 -0300" stop="20261206000000 -0300">
+    <title lang="es">Una aventura extraordinaria</title>
+  </programme>
+  <programme channel="ENTExtreme.cl" start="20261205123000 -0300" stop="20261205145900 -0300">
+    <title lang="es">Indiana Jones y el dial del destino</title>
+  </programme>
+  <programme channel="ENTExtreme.cl" start="20261205145900 -0300" stop="20261205170200 -0300">
+    <title lang="es">Terminator: Génesis</title>
+  </programme>
+  <programme channel="ENTExtreme.cl" start="20261205170200 -0300" stop="20261205194400 -0300">
+    <title lang="es">Transformers: La era de la extinción</title>
+  </programme>
+  <programme channel="ENTExtreme.cl" start="20261205194400 -0300" stop="20261205230000 -0300">
+    <title lang="es">El señor de los anillos: El retorno del rey</title>
+  </programme>
+  <programme channel="ENTExtreme.cl" start="20261205230000 -0300" stop="20261206010000 -0300">
+    <title lang="es">Megalodón</title>
+  </programme>
+  <programme channel="ENTChannel.cl" start="20261206000000 -0300" stop="20261206093500 -0300">
+    <title lang="es">Austin Powers: El agente internacional del misterio</title>
+  </programme>
+  <programme channel="ENTChannel.cl" start="20261206093500 -0300" stop="20261206111900 -0300">
+    <title lang="es">La llave maestra</title>
+  </programme>
+  <programme channel="ENTChannel.cl" start="20261206111900 -0300" stop="20261206130800 -0300">
+    <title lang="es">Mamma Mia!</title>
+  </programme>
+  <programme channel="ENTChannel.cl" start="20261206130800 -0300" stop="20261206151000 -0300">
+    <title lang="es">Iron Man</title>
+  </programme>
+  <programme channel="ENTChannel.cl" start="20261206151000 -0300" stop="20261206171300 -0300">
+    <title lang="es">Rocky</title>
+  </programme>
+  <programme channel="ENTChannel.cl" start="20261206171300 -0300" stop="20261206185900 -0300">
+    <title lang="es">Titanes del Pacífico: La insurrección</title>
+  </programme>
+  <programme channel="ENTChannel.cl" start="20261206185900 -0300" stop="20261206213100 -0300">
+    <title lang="es">Transformers 5: El último caballero</title>
+  </programme>
+  <programme channel="ENTChannel.cl" start="20261206213100 -0300" stop="20261206233000 -0300">
+    <title lang="es">Luna de miel en familia</title>
+  </programme>
+  <programme channel="ENTChannel.cl" start="20261206233000 -0300" stop="20261207000000 -0300">
+    <title lang="es">Los Simpson</title>
+  </programme>
+  <programme channel="ENTComedy.cl" start="20261206000000 -0300" stop="20261206092800 -0300">
+    <title lang="es">Dinosaurios</title>
+  </programme>
+  <programme channel="ENTComedy.cl" start="20261206092800 -0300" stop="20261206100000 -0300">
+    <title lang="es">La niñera</title>
+  </programme>
+  <programme channel="ENTComedy.cl" start="20261206100000 -0300" stop="20261206103000 -0300">
+    <title lang="es">El chapulín colorado</title>
+  </programme>
+  <programme channel="ENTComedy.cl" start="20261206103000 -0300" stop="20261206110000 -0300">
+    <title lang="es">ALF</title>
+  </programme>
+  <programme channel="ENTComedy.cl" start="20261206110000 -0300" stop="20261206113000 -0300">
+    <title lang="es">Malcolm el de en medio</title>
+  </programme>
+  <programme channel="ENTComedy.cl" start="20261206113000 -0300" stop="20261206120000 -0300">
+    <title lang="es">Friends</title>
+  </programme>
+  <programme channel="ENTComedy.cl" start="20261206120000 -0300" stop="20261206123000 -0300">
+    <title lang="es">El chavo</title>
+  </programme>
+  <programme channel="ENTComedy.cl" start="20261206123000 -0300" stop="20261206130000 -0300">
+    <title lang="es">Los Simpson</title>
+  </programme>
+  <programme channel="ENTComedy.cl" start="20261206130000 -0300" stop="20261206143200 -0300">
+    <title lang="es">Intensamente</title>
+  </programme>
+  <programme channel="ENTComedy.cl" start="20261206143200 -0300" stop="20261206162000 -0300">
+    <title lang="es">Cantando bajo la lluvia</title>
+  </programme>
+  <programme channel="ENTComedy.cl" start="20261206162000 -0300" stop="20261206175900 -0300">
+    <title lang="es">Monsters University</title>
+  </programme>
+  <programme channel="ENTComedy.cl" start="20261206175900 -0300" stop="20261206192800 -0300">
+    <title lang="es">Shrek 4: Para siempre</title>
+  </programme>
+  <programme channel="ENTComedy.cl" start="20261206192800 -0300" stop="20261206212500 -0300">
+    <title lang="es">Volver al futuro</title>
+  </programme>
+  <programme channel="ENTComedy.cl" start="20261206212500 -0300" stop="20261206233000 -0300">
+    <title lang="es">Jumanji: En la selva</title>
+  </programme>
+  <programme channel="ENTComedy.cl" start="20261206233000 -0300" stop="20261207000000 -0300">
+    <title lang="es">Smiling Friends</title>
+  </programme>
+  <programme channel="ENTMovies.cl" start="20261206000000 -0300" stop="20261206091200 -0300">
+    <title lang="es">Titanic</title>
+  </programme>
+  <programme channel="ENTMovies.cl" start="20261206091200 -0300" stop="20261206111700 -0300">
+    <title lang="es">La guerra de las galaxias</title>
+  </programme>
+  <programme channel="ENTMovies.cl" start="20261206111700 -0300" stop="20261206130500 -0300">
+    <title lang="es">Los reyes de la calle Mulberry: ¡Que reine el amor!</title>
+  </programme>
+  <programme channel="ENTMovies.cl" start="20261206130500 -0300" stop="20261206145100 -0300">
+    <title lang="es">Rápido y Furioso</title>
+  </programme>
+  <programme channel="ENTMovies.cl" start="20261206145100 -0300" stop="20261206164000 -0300">
+    <title lang="es">Una noche en el museo</title>
+  </programme>
+  <programme channel="ENTMovies.cl" start="20261206164000 -0300" stop="20261206181700 -0300">
+    <title lang="es">La nana mágica: Nanny McPhee</title>
+  </programme>
+  <programme channel="ENTMovies.cl" start="20261206181700 -0300" stop="20261206205800 -0300">
+    <title lang="es">Avatar</title>
+  </programme>
+  <programme channel="ENTMovies.cl" start="20261206205800 -0300" stop="20261206220400 -0300">
+    <title lang="es">Lilo y Stitch 2: Stitch en cortocircuito</title>
+  </programme>
+  <programme channel="ENTMovies.cl" start="20261206220400 -0300" stop="20261207000000 -0300">
+    <title lang="es">Barbie</title>
+  </programme>
+  <programme channel="ENTDrama.cl" start="20261206000000 -0300" stop="20261206091900 -0300">
+    <title lang="es">Jack Reacher: Bajo la mira</title>
+  </programme>
+  <programme channel="ENTDrama.cl" start="20261206091900 -0300" stop="20261206115700 -0300">
+    <title lang="es">Elvis</title>
+  </programme>
+  <programme channel="ENTDrama.cl" start="20261206115700 -0300" stop="20261206142000 -0300">
+    <title lang="es">A. I. - Inteligencia Artificial</title>
+  </programme>
+  <programme channel="ENTDrama.cl" start="20261206142000 -0300" stop="20261206161200 -0300">
+    <title lang="es">Barry Seal: Sólo en América</title>
+  </programme>
+  <programme channel="ENTDrama.cl" start="20261206161200 -0300" stop="20261206182700 -0300">
+    <title lang="es">El gran Gatsby</title>
+  </programme>
+  <programme channel="ENTDrama.cl" start="20261206182700 -0300" stop="20261206203400 -0300">
+    <title lang="es">Batman</title>
+  </programme>
+  <programme channel="ENTDrama.cl" start="20261206203400 -0300" stop="20261206221900 -0300">
+    <title lang="es">El joven manos de tijera</title>
+  </programme>
+  <programme channel="ENTDrama.cl" start="20261206221900 -0300" stop="20261207000000 -0300">
+    <title lang="es">Alguien como tú</title>
+  </programme>
+  <programme channel="ENTExtreme.cl" start="20261206010000 -0300" stop="20261206105100 -0300">
+    <title lang="es">El señor de los anillos: Las dos torres</title>
+  </programme>
+  <programme channel="ENTExtreme.cl" start="20261206105100 -0300" stop="20261206123000 -0300">
+    <title lang="es">The Marvels</title>
+  </programme>
+  <programme channel="ENTExtreme.cl" start="20261206123000 -0300" stop="20261206143700 -0300">
+    <title lang="es">Karate Kid</title>
+  </programme>
+  <programme channel="ENTExtreme.cl" start="20261206143700 -0300" stop="20261206162300 -0300">
+    <title lang="es">Dunkerque</title>
+  </programme>
+  <programme channel="ENTExtreme.cl" start="20261206162300 -0300" stop="20261206182000 -0300">
+    <title lang="es">Creed 3</title>
+  </programme>
+  <programme channel="ENTExtreme.cl" start="20261206182000 -0300" stop="20261206201600 -0300">
+    <title lang="es">Los cazadores del arca perdida</title>
+  </programme>
+  <programme channel="ENTExtreme.cl" start="20261206201600 -0300" stop="20261206221600 -0300">
+    <title lang="es">Guardianes de la galaxia</title>
+  </programme>
+  <programme channel="ENTExtreme.cl" start="20261206221600 -0300" stop="20261207000000 -0300">
+    <title lang="es">Dr. Cable: El desastre llama a la puerta</title>
   </programme>
   <programme channel="HBO.cl" start="20261207000000 -0300" stop="20261207090000 -0300">
     <title lang="es">Definitivamente, Tal Vez</title>
@@ -983,5 +980,56 @@
   </programme>
   <programme channel="HBO2.cl" start="20261209213600 -0300" stop="20261210000000 -0300">
     <title lang="es">Cumbres borrascosas</title>
+  </programme>
+  <programme channel="HBO.cl" start="20261210010000 -0300" stop="20261210090000 -0300">
+    <title lang="es">En el Tornado</title>
+  </programme>
+  <programme channel="HBO.cl" start="20261210090000 -0300" stop="20261210110400 -0300">
+    <title lang="es">Luna de Miel en Familia</title>
+  </programme>
+  <programme channel="HBO.cl" start="20261210110400 -0300" stop="20261210132100 -0300">
+    <title lang="es">Parque Jurásico 2: El Mundo Perdido</title>
+  </programme>
+  <programme channel="HBO.cl" start="20261210132100 -0300" stop="20261210150800 -0300">
+    <title lang="es">Goat: La cabra que cambió el juego</title>
+  </programme>
+  <programme channel="HBO.cl" start="20261210150800 -0300" stop="20261210170000 -0300">
+    <title lang="es">Beetlejuice Beetlejuice</title>
+  </programme>
+  <programme channel="HBO.cl" start="20261210170000 -0300" stop="20261210190700 -0300">
+    <title lang="es">Escape bajo fuego</title>
+  </programme>
+  <programme channel="HBO.cl" start="20261210190700 -0300" stop="20261210221200 -0300">
+    <title lang="es">Batman</title>
+  </programme>
+  <programme channel="HBO.cl" start="20261210221200 -0300" stop="20261211000000 -0300">
+    <title lang="es">Tierras perdidas</title>
+  </programme>
+  <programme channel="HBO2.cl" start="20261210000000 -0300" stop="20261210090000 -0300">
+    <title lang="es">Hasta Que Amanezca</title>
+  </programme>
+  <programme channel="HBO2.cl" start="20261210090000 -0300" stop="20261210105500 -0300">
+    <title lang="es">Policias de repuesto</title>
+  </programme>
+  <programme channel="HBO2.cl" start="20261210105500 -0300" stop="20261210125500 -0300">
+    <title lang="es">Jack El Cazagigantes</title>
+  </programme>
+  <programme channel="HBO2.cl" start="20261210125500 -0300" stop="20261210132300 -0300">
+    <title lang="es">En busca de Harry</title>
+  </programme>
+  <programme channel="HBO2.cl" start="20261210132300 -0300" stop="20261210155300 -0300">
+    <title lang="es">Harry Potter y el Prisionero de Azkabán</title>
+  </programme>
+  <programme channel="HBO2.cl" start="20261210155300 -0300" stop="20261210172800 -0300">
+    <title lang="es">Tiburón de guerra</title>
+  </programme>
+  <programme channel="HBO2.cl" start="20261210172800 -0300" stop="20261210194000 -0300">
+    <title lang="es">Hamnet</title>
+  </programme>
+  <programme channel="HBO2.cl" start="20261210194000 -0300" stop="20261210222200 -0300">
+    <title lang="es">Duna</title>
+  </programme>
+  <programme channel="HBO2.cl" start="20261210222200 -0300" stop="20261211010000 -0300">
+    <title lang="es">Mujer Maravilla 1984</title>
   </programme>
 </tv>
