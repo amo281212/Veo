@@ -1109,7 +1109,14 @@
       "Miércoles": [],
       "Jueves": [],
       "Viernes": [],
-      "Sábado": [],
+      "Sábado": [
+        {
+          "nombre": "La edad de la inocencia",
+          "inicio": "11:39",
+          "fin": "13:57",
+          "descripcion": ""
+        }
+      ],
       "Domingo": []
     },
     "ENTDrama.cl": {
