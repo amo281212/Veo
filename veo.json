@@ -900,38 +900,7 @@
       "Lunes": [],
       "Martes": [],
       "Miércoles": [],
-      "Jueves": [
-        {
-          "nombre": "Titanes del Pacífico",
-          "inicio": "15:10",
-          "fin": "17:13",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Piratas del Caribe 5: La venganza de Salazar",
-          "inicio": "17:13",
-          "fin": "19:15",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Furia de Titanes 2",
-          "inicio": "19:15",
-          "fin": "20:51",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Oblivion: El tiempo del olvido",
-          "inicio": "20:51",
-          "fin": "22:54",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Guardianes de la galaxia",
-          "inicio": "22:54",
-          "fin": "01:00",
-          "descripcion": ""
-        }
-      ],
+      "Jueves": [],
       "Viernes": [
         {
           "nombre": "Maze Runner: La cura mortal",
