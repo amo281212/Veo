@@ -1010,7 +1010,14 @@
           "descripcion": ""
         }
       ],
-      "Domingo": []
+      "Domingo": [
+        {
+          "nombre": "Dinosaurios",
+          "inicio": "00:00",
+          "fin": "09:28",
+          "descripcion": ""
+        }
+      ]
     },
     "ENTMovies.cl": {
       "Lunes": [],
