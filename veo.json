@@ -1058,6 +1058,12 @@
           "inicio": "12:30",
           "fin": "13:00",
           "descripcion": ""
+        },
+        {
+          "nombre": "Intensamente",
+          "inicio": "13:00",
+          "fin": "14:32",
+          "descripcion": ""
         }
       ]
     },
