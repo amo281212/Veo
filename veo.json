@@ -873,38 +873,7 @@
       "Lunes": [],
       "Martes": [],
       "Miércoles": [],
-      "Jueves": [
-        {
-          "nombre": "Los Locos Addams II",
-          "inicio": "16:15",
-          "fin": "17:50",
-          "descripcion": ""
-        },
-        {
-          "nombre": "El día de la Marmota",
-          "inicio": "17:50",
-          "fin": "19:33",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Sintonía de Amor",
-          "inicio": "19:33",
-          "fin": "21:19",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Cruella",
-          "inicio": "21:19",
-          "fin": "23:30",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Smiling Friends",
-          "inicio": "23:30",
-          "fin": "00:00",
-          "descripcion": ""
-        }
-      ],
+      "Jueves": [],
       "Viernes": [
         {
           "nombre": "Dinosaurios",
