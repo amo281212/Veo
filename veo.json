@@ -860,62 +860,7 @@
       "Jueves": [],
       "Viernes": [],
       "Sábado": [],
-      "Domingo": [
-        {
-          "nombre": "Austin Powers: El agente internacional del misterio",
-          "inicio": "00:00",
-          "fin": "09:35",
-          "descripcion": ""
-        },
-        {
-          "nombre": "La llave maestra",
-          "inicio": "09:35",
-          "fin": "11:19",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Mamma Mia!",
-          "inicio": "11:19",
-          "fin": "13:08",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Iron Man",
-          "inicio": "13:08",
-          "fin": "15:10",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Rocky",
-          "inicio": "15:10",
-          "fin": "17:13",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Titanes del Pacífico: La insurrección",
-          "inicio": "17:13",
-          "fin": "18:59",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Transformers 5: El último caballero",
-          "inicio": "18:59",
-          "fin": "21:31",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Luna de miel en familia",
-          "inicio": "21:31",
-          "fin": "23:30",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Los Simpson",
-          "inicio": "23:30",
-          "fin": "00:00",
-          "descripcion": ""
-        }
-      ]
+      "Domingo": []
     },
     "ENTComedy.cl": {
       "Lunes": [],
