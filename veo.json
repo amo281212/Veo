@@ -859,50 +859,7 @@
       "Miércoles": [],
       "Jueves": [],
       "Viernes": [],
-      "Sábado": [
-        {
-          "nombre": "La casa de muñecas de Gabby: La película",
-          "inicio": "12:48",
-          "fin": "14:22",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Misión Imposible 5: Nación secreta",
-          "inicio": "14:22",
-          "fin": "16:32",
-          "descripcion": ""
-        },
-        {
-          "nombre": "El gran Showman",
-          "inicio": "16:32",
-          "fin": "18:14",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Las guerreras k-pop",
-          "inicio": "18:14",
-          "fin": "19:48",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Star Wars: El ascenso de Skywalker",
-          "inicio": "19:48",
-          "fin": "22:06",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Detective por error",
-          "inicio": "22:06",
-          "fin": "23:30",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Los Simpson",
-          "inicio": "23:30",
-          "fin": "00:00",
-          "descripcion": ""
-        }
-      ],
+      "Sábado": [],
       "Domingo": [
         {
           "nombre": "Austin Powers: El agente internacional del misterio",
