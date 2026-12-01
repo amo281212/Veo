@@ -877,44 +877,7 @@
       "Miércoles": [],
       "Jueves": [],
       "Viernes": [],
-      "Sábado": [
-        {
-          "nombre": "La edad de la inocencia",
-          "inicio": "11:39",
-          "fin": "13:57",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Sin tiempo para morir",
-          "inicio": "13:57",
-          "fin": "16:40",
-          "descripcion": ""
-        },
-        {
-          "nombre": "La trampa",
-          "inicio": "16:40",
-          "fin": "18:23",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Los tipos malos 2",
-          "inicio": "18:23",
-          "fin": "20:00",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Rápidos y Furiosos: Hobbs y Shaw",
-          "inicio": "20:00",
-          "fin": "22:13",
-          "descripcion": ""
-        },
-        {
-          "nombre": "S.O.S. Vecinos al ataque",
-          "inicio": "22:13",
-          "fin": "00:00",
-          "descripcion": ""
-        }
-      ],
+      "Sábado": [],
       "Domingo": [
         {
           "nombre": "Titanic",
