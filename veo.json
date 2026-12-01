@@ -905,6 +905,12 @@
           "inicio": "15:00",
           "fin": "16:43",
           "descripcion": ""
+        },
+        {
+          "nombre": "Black Widow",
+          "inicio": "16:43",
+          "fin": "18:52",
+          "descripcion": ""
         }
       ],
       "Jueves": [],
