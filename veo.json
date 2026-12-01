@@ -886,44 +886,7 @@
       "Miércoles": [],
       "Jueves": [],
       "Viernes": [],
-      "Sábado": [
-        {
-          "nombre": "Mujercitas",
-          "inicio": "12:04",
-          "fin": "14:21",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Rebeldes",
-          "inicio": "14:21",
-          "fin": "15:54",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Contagio",
-          "inicio": "15:54",
-          "fin": "17:41",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Capitán de mar y guerra: La costa más lejana del mundo",
-          "inicio": "17:41",
-          "fin": "19:54",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Everest",
-          "inicio": "19:54",
-          "fin": "21:53",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Una aventura extraordinaria",
-          "inicio": "21:53",
-          "fin": "00:00",
-          "descripcion": ""
-        }
-      ],
+      "Sábado": [],
       "Domingo": [
         {
           "nombre": "Jack Reacher: Bajo la mira",
