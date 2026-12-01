@@ -887,56 +887,7 @@
       "Jueves": [],
       "Viernes": [],
       "Sábado": [],
-      "Domingo": [
-        {
-          "nombre": "Jack Reacher: Bajo la mira",
-          "inicio": "00:00",
-          "fin": "09:19",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Elvis",
-          "inicio": "09:19",
-          "fin": "11:57",
-          "descripcion": ""
-        },
-        {
-          "nombre": "A. I. - Inteligencia Artificial",
-          "inicio": "11:57",
-          "fin": "14:20",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Barry Seal: Sólo en América",
-          "inicio": "14:20",
-          "fin": "16:12",
-          "descripcion": ""
-        },
-        {
-          "nombre": "El gran Gatsby",
-          "inicio": "16:12",
-          "fin": "18:27",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Batman",
-          "inicio": "18:27",
-          "fin": "20:34",
-          "descripcion": ""
-        },
-        {
-          "nombre": "El joven manos de tijera",
-          "inicio": "20:34",
-          "fin": "22:19",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Alguien como tú",
-          "inicio": "22:19",
-          "fin": "00:00",
-          "descripcion": ""
-        }
-      ]
+      "Domingo": []
     },
     "ENTExtreme.cl": {
       "Lunes": [],
