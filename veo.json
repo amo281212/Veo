@@ -895,38 +895,7 @@
       "Miércoles": [],
       "Jueves": [],
       "Viernes": [],
-      "Sábado": [
-        {
-          "nombre": "Indiana Jones y el dial del destino",
-          "inicio": "12:30",
-          "fin": "14:59",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Terminator: Génesis",
-          "inicio": "14:59",
-          "fin": "17:02",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Transformers: La era de la extinción",
-          "inicio": "17:02",
-          "fin": "19:44",
-          "descripcion": ""
-        },
-        {
-          "nombre": "El señor de los anillos: El retorno del rey",
-          "inicio": "19:44",
-          "fin": "23:00",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Megalodón",
-          "inicio": "23:00",
-          "fin": "01:00",
-          "descripcion": ""
-        }
-      ],
+      "Sábado": [],
       "Domingo": [
         {
           "nombre": "El señor de los anillos: Las dos torres",
