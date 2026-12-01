@@ -896,56 +896,7 @@
       "Jueves": [],
       "Viernes": [],
       "Sábado": [],
-      "Domingo": [
-        {
-          "nombre": "El señor de los anillos: Las dos torres",
-          "inicio": "01:00",
-          "fin": "10:51",
-          "descripcion": ""
-        },
-        {
-          "nombre": "The Marvels",
-          "inicio": "10:51",
-          "fin": "12:30",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Karate Kid",
-          "inicio": "12:30",
-          "fin": "14:37",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Dunkerque",
-          "inicio": "14:37",
-          "fin": "16:23",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Creed 3",
-          "inicio": "16:23",
-          "fin": "18:20",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Los cazadores del arca perdida",
-          "inicio": "18:20",
-          "fin": "20:16",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Guardianes de la galaxia",
-          "inicio": "20:16",
-          "fin": "22:16",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Dr. Cable: El desastre llama a la puerta",
-          "inicio": "22:16",
-          "fin": "00:00",
-          "descripcion": ""
-        }
-      ]
+      "Domingo": []
     }
   }
 }
