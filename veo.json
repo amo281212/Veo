@@ -878,62 +878,7 @@
       "Jueves": [],
       "Viernes": [],
       "Sábado": [],
-      "Domingo": [
-        {
-          "nombre": "Titanic",
-          "inicio": "00:00",
-          "fin": "09:12",
-          "descripcion": ""
-        },
-        {
-          "nombre": "La guerra de las galaxias",
-          "inicio": "09:12",
-          "fin": "11:17",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Los reyes de la calle Mulberry: ¡Que reine el amor!",
-          "inicio": "11:17",
-          "fin": "13:05",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Rápido y Furioso",
-          "inicio": "13:05",
-          "fin": "14:51",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Una noche en el museo",
-          "inicio": "14:51",
-          "fin": "16:40",
-          "descripcion": ""
-        },
-        {
-          "nombre": "La nana mágica: Nanny McPhee",
-          "inicio": "16:40",
-          "fin": "18:17",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Avatar",
-          "inicio": "18:17",
-          "fin": "20:58",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Lilo y Stitch 2: Stitch en cortocircuito",
-          "inicio": "20:58",
-          "fin": "22:04",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Barbie",
-          "inicio": "22:04",
-          "fin": "00:00",
-          "descripcion": ""
-        }
-      ]
+      "Domingo": []
     },
     "ENTDrama.cl": {
       "Lunes": [],
