@@ -855,7 +855,14 @@
     },
     "ENTChannel.cl": {
       "Lunes": [],
-      "Martes": [],
+      "Martes": [
+        {
+          "nombre": "El Curioso Caso de Benjamin Button",
+          "inicio": "18:54",
+          "fin": "21:39",
+          "descripcion": ""
+        }
+      ],
       "Miércoles": [],
       "Jueves": [],
       "Viernes": [],
