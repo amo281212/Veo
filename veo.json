@@ -1442,7 +1442,14 @@
           "descripcion": ""
         }
       ],
-      "Jueves": [],
+      "Jueves": [
+        {
+          "nombre": "Piratas del Caribe 2",
+          "inicio": "00:49",
+          "fin": "10:19",
+          "descripcion": ""
+        }
+      ],
       "Viernes": [],
       "Sábado": [],
       "Domingo": []
