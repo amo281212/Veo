@@ -918,7 +918,14 @@
           "descripcion": ""
         }
       ],
-      "Jueves": [],
+      "Jueves": [
+        {
+          "nombre": "Gerónimo: Una leyenda",
+          "inicio": "00:00",
+          "fin": "09:50",
+          "descripcion": ""
+        }
+      ],
       "Viernes": [],
       "Sábado": [],
       "Domingo": []
