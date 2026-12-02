@@ -1291,7 +1291,14 @@
     "ENTDrama.cl": {
       "Lunes": [],
       "Martes": [],
-      "Miércoles": [],
+      "Miércoles": [
+        {
+          "nombre": "Dunkerque",
+          "inicio": "00:00",
+          "fin": "11:39",
+          "descripcion": ""
+        }
+      ],
       "Jueves": [],
       "Viernes": [],
       "Sábado": [],
