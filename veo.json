@@ -1341,6 +1341,12 @@
           "inicio": "00:00",
           "fin": "11:40",
           "descripcion": ""
+        },
+        {
+          "nombre": "Sólo tú",
+          "inicio": "11:40",
+          "fin": "13:30",
+          "descripcion": ""
         }
       ],
       "Viernes": [],
