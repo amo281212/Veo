@@ -975,7 +975,14 @@
     "ENTComedy.cl": {
       "Lunes": [],
       "Martes": [],
-      "Miércoles": [],
+      "Miércoles": [
+        {
+          "nombre": "Patch Adams",
+          "inicio": "00:00",
+          "fin": "09:01",
+          "descripcion": ""
+        }
+      ],
       "Jueves": [],
       "Viernes": [],
       "Sábado": [],
