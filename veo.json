@@ -1347,6 +1347,12 @@
           "inicio": "11:40",
           "fin": "13:30",
           "descripcion": ""
+        },
+        {
+          "nombre": "Vuelo a la libertad",
+          "inicio": "13:30",
+          "fin": "15:23",
+          "descripcion": ""
         }
       ],
       "Viernes": [],
