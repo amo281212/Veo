@@ -1166,7 +1166,14 @@
     "ENTMovies.cl": {
       "Lunes": [],
       "Martes": [],
-      "Miércoles": [],
+      "Miércoles": [
+        {
+          "nombre": "¿Quién engañó a Roger Rabbit?",
+          "inicio": "00:00",
+          "fin": "09:41",
+          "descripcion": ""
+        }
+      ],
       "Jueves": [],
       "Viernes": [],
       "Sábado": [],
