@@ -1121,6 +1121,12 @@
           "inicio": "13:00",
           "fin": "14:39",
           "descripcion": ""
+        },
+        {
+          "nombre": "La máscara",
+          "inicio": "14:39",
+          "fin": "16:19",
+          "descripcion": ""
         }
       ],
       "Viernes": [],
