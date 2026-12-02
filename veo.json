@@ -1392,7 +1392,14 @@
     "ENTExtreme.cl": {
       "Lunes": [],
       "Martes": [],
-      "Miércoles": [],
+      "Miércoles": [
+        {
+          "nombre": "Ready Player One: Comienza el juego",
+          "inicio": "00:00",
+          "fin": "12:02",
+          "descripcion": ""
+        }
+      ],
       "Jueves": [],
       "Viernes": [],
       "Sábado": [],
