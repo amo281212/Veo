@@ -1422,6 +1422,12 @@
           "inicio": "18:00",
           "fin": "19:46",
           "descripcion": ""
+        },
+        {
+          "nombre": "Operación Valquiria",
+          "inicio": "19:46",
+          "fin": "21:42",
+          "descripcion": ""
         }
       ],
       "Jueves": [],
