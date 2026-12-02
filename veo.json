@@ -981,6 +981,12 @@
           "inicio": "00:00",
           "fin": "09:01",
           "descripcion": ""
+        },
+        {
+          "nombre": "Dinosaurios",
+          "inicio": "09:01",
+          "fin": "09:30",
+          "descripcion": ""
         }
       ],
       "Jueves": [],
