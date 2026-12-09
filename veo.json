@@ -883,50 +883,7 @@
     "ENTDrama.cl": {
       "Lunes": [],
       "Martes": [],
-      "Miércoles": [
-        {
-          "nombre": "Dunkerque",
-          "inicio": "00:00",
-          "fin": "11:39",
-          "descripcion": ""
-        },
-        {
-          "nombre": "El gran pequeño",
-          "inicio": "11:39",
-          "fin": "13:22",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Interestelar",
-          "inicio": "13:22",
-          "fin": "16:12",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Talentos ocultos",
-          "inicio": "16:12",
-          "fin": "18:19",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Siempre a tu lado: Hachiko",
-          "inicio": "18:19",
-          "fin": "19:52",
-          "descripcion": ""
-        },
-        {
-          "nombre": "El gran Showman",
-          "inicio": "19:52",
-          "fin": "21:34",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Náufrago",
-          "inicio": "21:34",
-          "fin": "00:00",
-          "descripcion": ""
-        }
-      ],
+      "Miércoles": [],
       "Jueves": [
         {
           "nombre": "Diario de una pasión",
