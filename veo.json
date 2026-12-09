@@ -884,56 +884,7 @@
       "Lunes": [],
       "Martes": [],
       "Miércoles": [],
-      "Jueves": [
-        {
-          "nombre": "Diario de una pasión",
-          "inicio": "00:00",
-          "fin": "11:40",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Sólo tú",
-          "inicio": "11:40",
-          "fin": "13:30",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Vuelo a la libertad",
-          "inicio": "13:30",
-          "fin": "15:23",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Luna de miel en familia",
-          "inicio": "15:23",
-          "fin": "17:19",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Las locuras de Dick y Jane",
-          "inicio": "17:19",
-          "fin": "18:48",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Patch Adams",
-          "inicio": "18:48",
-          "fin": "20:43",
-          "descripcion": ""
-        },
-        {
-          "nombre": "La llegada",
-          "inicio": "20:43",
-          "fin": "22:39",
-          "descripcion": ""
-        },
-        {
-          "nombre": "El cadáver de la novia",
-          "inicio": "22:39",
-          "fin": "00:00",
-          "descripcion": ""
-        }
-      ],
+      "Jueves": [],
       "Viernes": [],
       "Sábado": [],
       "Domingo": []
