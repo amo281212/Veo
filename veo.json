@@ -857,56 +857,7 @@
       "Lunes": [],
       "Martes": [],
       "Miércoles": [],
-      "Jueves": [
-        {
-          "nombre": "Gerónimo: Una leyenda",
-          "inicio": "00:00",
-          "fin": "09:50",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Tomorrowland",
-          "inicio": "09:50",
-          "fin": "11:56",
-          "descripcion": ""
-        },
-        {
-          "nombre": "El Grinch",
-          "inicio": "11:56",
-          "fin": "13:38",
-          "descripcion": ""
-        },
-        {
-          "nombre": "La leyenda del tesoro perdido",
-          "inicio": "13:38",
-          "fin": "15:45",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Las aventuras del Barón Munchausen",
-          "inicio": "15:45",
-          "fin": "17:52",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Ben-Hur",
-          "inicio": "17:52",
-          "fin": "21:39",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Sin escalas",
-          "inicio": "21:39",
-          "fin": "23:30",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Los Simpson",
-          "inicio": "23:30",
-          "fin": "00:00",
-          "descripcion": ""
-        }
-      ],
+      "Jueves": [],
       "Viernes": [],
       "Sábado": [],
       "Domingo": []
