@@ -874,62 +874,7 @@
     "ENTMovies.cl": {
       "Lunes": [],
       "Martes": [],
-      "Miércoles": [
-        {
-          "nombre": "¿Quién engañó a Roger Rabbit?",
-          "inicio": "00:00",
-          "fin": "09:41",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Misión Imposible: La sentencia final",
-          "inicio": "09:41",
-          "fin": "12:29",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Abracadabra",
-          "inicio": "12:29",
-          "fin": "14:07",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Rápidos y furiosos",
-          "inicio": "14:07",
-          "fin": "15:52",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Austin Powers 2: El espía seductor",
-          "inicio": "15:52",
-          "fin": "17:30",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Maléfica",
-          "inicio": "17:30",
-          "fin": "19:03",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Sonido de libertad",
-          "inicio": "19:03",
-          "fin": "21:09",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Winnie the Pooh",
-          "inicio": "21:09",
-          "fin": "22:08",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Thor: Un mundo oscuro",
-          "inicio": "22:08",
-          "fin": "00:00",
-          "descripcion": ""
-        }
-      ],
+      "Miércoles": [],
       "Jueves": [
         {
           "nombre": "El turista",
