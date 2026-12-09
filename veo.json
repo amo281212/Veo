@@ -875,68 +875,7 @@
       "Lunes": [],
       "Martes": [],
       "Miércoles": [],
-      "Jueves": [
-        {
-          "nombre": "El turista",
-          "inicio": "00:00",
-          "fin": "09:17",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Super Mario Bros: La película",
-          "inicio": "09:17",
-          "fin": "10:49",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Armados y peligrosos",
-          "inicio": "10:49",
-          "fin": "12:18",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Hombres de Negro",
-          "inicio": "12:18",
-          "fin": "13:54",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Rápidos y furiosos 6",
-          "inicio": "13:54",
-          "fin": "16:01",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Frozen: Una aventura congelada",
-          "inicio": "16:01",
-          "fin": "17:39",
-          "descripcion": ""
-        },
-        {
-          "nombre": "La casa de muñecas de Gabby: La película",
-          "inicio": "17:39",
-          "fin": "19:14",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Cars 3",
-          "inicio": "19:14",
-          "fin": "20:52",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Las aventuras de Sharkboy y Lavagirl",
-          "inicio": "20:52",
-          "fin": "22:23",
-          "descripcion": ""
-        },
-        {
-          "nombre": "31 Minutos: Calurosa Navidad",
-          "inicio": "22:23",
-          "fin": "00:00",
-          "descripcion": ""
-        }
-      ],
+      "Jueves": [],
       "Viernes": [],
       "Sábado": [],
       "Domingo": []
