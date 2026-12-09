@@ -892,56 +892,7 @@
     "ENTExtreme.cl": {
       "Lunes": [],
       "Martes": [],
-      "Miércoles": [
-        {
-          "nombre": "Ready Player One: Comienza el juego",
-          "inicio": "00:00",
-          "fin": "12:02",
-          "descripcion": ""
-        },
-        {
-          "nombre": "X-Men: Dark Phoenix",
-          "inicio": "12:02",
-          "fin": "13:52",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Cómo entrenar a tu dragón",
-          "inicio": "13:52",
-          "fin": "15:53",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Iron Man 3",
-          "inicio": "15:53",
-          "fin": "18:00",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Rápido y furioso",
-          "inicio": "18:00",
-          "fin": "19:46",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Operación Valquiria",
-          "inicio": "19:46",
-          "fin": "21:42",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Pixeles",
-          "inicio": "21:42",
-          "fin": "23:25",
-          "descripcion": ""
-        },
-        {
-          "nombre": "Gravedad",
-          "inicio": "23:25",
-          "fin": "00:49",
-          "descripcion": ""
-        }
-      ],
+      "Miércoles": [],
       "Jueves": [
         {
           "nombre": "Piratas del Caribe 2",
